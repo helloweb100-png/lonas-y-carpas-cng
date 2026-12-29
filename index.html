@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lonas y carpas CNG | Renta de carpas, lonas, sillas y mesas en CDMX y Edomex</title>
+<meta name="description" content="Renta de carpas, lonas, sillas y mesas para bodas, fiestas y eventos empresariales en CDMX y Estado de México. Atención 24 horas. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#0A0908">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Lonas y carpas CNG | Bajo nuestro techo, tu evento brilla">
+<meta property="og:description" content="Carpas, lonas, sillas y mesas para bodas, fiestas y eventos empresariales en CDMX y Estado de México. 24 horas.">
+<meta property="og:image" content="assets/img/021-foto.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js')}</script>
+<noscript><style>#cargador{display:none!important}</style></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Lonas y carpas CNG","description":"Renta de carpas, lonas, sillas y mesas para fiestas, bodas y eventos empresariales en CDMX y Estado de México.","telephone":"+525662771857","openingHours":"Mo-Su 00:00-23:59","areaServed":["Ciudad de México","Estado de México"],"image":"assets/logo.png","sameAs":["https://www.tiktok.com/@lonasycarpascng22"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Qué rentan?","acceptedAnswer":{"@type":"Answer","text":"Rentamos carpas, lonas, sillas y mesas para eventos."} },
+{"@type":"Question","name":"¿En qué zonas dan servicio?","acceptedAnswer":{"@type":"Answer","text":"Damos servicio en la Ciudad de México y en el Estado de México."} },
+{"@type":"Question","name":"¿Atienden a cualquier hora?","acceptedAnswer":{"@type":"Answer","text":"Sí, atendemos las 24 horas."} },
+{"@type":"Question","name":"¿Para qué eventos rentan?","acceptedAnswer":{"@type":"Answer","text":"Para fiestas, bodas y eventos empresariales."} },
+{"@type":"Question","name":"¿Cómo pido mi cotización?","acceptedAnswer":{"@type":"Answer","text":"Por el formulario de la página o directo por WhatsApp: cuéntanos la fecha, el lugar y qué necesitas."} },
+{"@type":"Question","name":"¿Puedo elegir el color de la carpa?","acceptedAnswer":{"@type":"Answer","text":"Hemos montado vuelos en rosa, verde, naranja y morado; escríbenos y confirmamos opciones para tu fecha."} }
+]
+}
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- ============ CARGADOR ============ -->
+<div id="cargador" aria-hidden="true">
+  <div class="pnl pl"></div><div class="pnl pr"></div>
+  <div class="ld-centro">
+    <div class="ld-svg">
+      <svg viewBox="0 0 200 200" width="100%" height="100%">
+        <defs><linearGradient id="gldr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8F6A2A"/><stop offset=".5" stop-color="#F0D58C"/><stop offset="1" stop-color="#C9A55E"/></linearGradient></defs>
+        <circle class="ld-anillo" cx="100" cy="100" r="70" pathLength="1" fill="none" stroke="url(#gldr)" stroke-width="2.5" stroke-linecap="round" transform="rotate(-90 100 100)"/>
+        <path class="ld-techo" d="M62 112 L100 62 L138 112 M72 112 L100 76 L128 112" pathLength="1" fill="none" stroke="#F0D58C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="insig ld-logo"><img src="assets/logo.png" alt="" width="340" height="340"></span>
+    </div>
+    <p class="ld-txt">CARPAS Y LONAS</p>
+    <div class="ld-barra"><span></span></div>
+    <p class="ld-num" id="ldNum">000</p>
+  </div>
+</div>
+
+<div id="prog" aria-hidden="true"></div>
+<div id="cursor" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <a class="marca" href="#inicio" aria-label="Lonas y carpas CNG, inicio">
+    <span class="insig"><img src="assets/logo.png" alt="Logo de Lonas y carpas CNG" width="340" height="340"></span>
+    <span class="marca-t"><b>CNG</b><small>CARPAS Y LONAS</small></span>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#rentamos">Qué rentamos</a><a href="#eventos">Eventos</a><a href="#proceso">Proceso</a><a href="#galeria">Galería</a><a href="#colores">Colores</a><a href="#preguntas">Preguntas</a>
+  </nav>
+  <div class="hdr-acc">
+    <a class="btn btn-p btn-sm" href="#contacto" data-wa="Hola, quiero cotizar la renta de carpas, lonas, sillas o mesas para mi evento.">Cotizar ahora</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#rentamos">Qué rentamos</a><a href="#eventos">Eventos</a><a href="#proceso">Proceso</a><a href="#galeria">Galería</a><a href="#colores">Colores</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+  </nav>
+  <p class="menu-pie">Atendemos las 24 horas · CDMX y Estado de México</p>
+</div>
+
+<main id="inicio">
+
+<!-- ============ S1 HERO ============ -->
+<section class="hero" aria-labelledby="h1">
+  <canvas id="escena" aria-hidden="true"></canvas>
+  <div class="hero-vel" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-txt">
+      <p class="eyebrow hero-in">Renta de carpas y lonas · CDMX y Edomex · 24 h</p>
+      <h1 class="h1" id="h1">
+        <span class="ln"><span>Bajo nuestro techo,</span></span>
+        <span class="ln"><span>tu evento</span></span>
+        <span class="ln"><span class="rel"><em class="oro brilla">brilla.</em><i class="spark s1">✦</i><i class="spark s2">✦</i><i class="spark s3">✦</i><i class="spark s4">✦</i></span></span>
+      </h1>
+      <p class="sub hero-in">Carpas, lonas, sillas y mesas para bodas, fiestas y eventos empresariales. Llegamos, montamos y lo dejamos listo, a cualquier hora, en CDMX y Estado de México.</p>
+      <div class="hero-cta hero-in">
+        <a class="btn btn-p mag" href="#contacto" data-wa="Hola, quiero cotizar mi evento. ¿Me pueden apoyar con carpas, lonas, sillas o mesas?">Quiero cotizar mi evento</a>
+        <a class="btn btn-s" href="#galeria">Ver cómo montamos</a>
+      </div>
+      <ul class="chips hero-in" aria-label="Datos clave">
+        <li>24 horas</li><li>CDMX + Edomex</li><li>Bodas · Fiestas · Empresas</li>
+      </ul>
+    </div>
+    <div class="anillo hero-in" aria-hidden="true">
+      <svg viewBox="0 0 400 400" class="anillo-svg">
+        <defs>
+          <path id="ringp" d="M200,200 m-150,0 a150,150 0 1,1 300,0 a150,150 0 1,1 -300,0"/>
+          <linearGradient id="garco" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8F6A2A" stop-opacity="0"/><stop offset=".6" stop-color="#F7E3AE"/><stop offset="1" stop-color="#C9A55E"/></linearGradient>
+        </defs>
+        <g class="g-txt"><text font-family="Montserrat,sans-serif" font-weight="600" font-size="12" fill="#C9A55E"><textPath href="#ringp" textLength="930" lengthAdjust="spacing">RENTA DE CARPAS · LONAS · SILLAS · MESAS · 24 HORAS · CDMX Y ESTADO DE MÉXICO ·</textPath></text></g>
+        <g class="g-pun"><circle cx="200" cy="200" r="178" fill="none" stroke="rgba(201,165,94,.45)" stroke-width="1" stroke-dasharray="2 9" stroke-linecap="round"/></g>
+        <g class="g-arco"><circle cx="200" cy="200" r="126" fill="none" stroke="url(#garco)" stroke-width="2" pathLength="1" stroke-dasharray=".28 .72" stroke-linecap="round"/></g>
+        <g class="g-orb"><circle cx="200" cy="22" r="4" fill="#FFD98A"/></g>
+      </svg>
+      <span class="halo"></span>
+      <span class="insig anillo-logo"><img src="assets/logo.png" alt="Insignia dorada de CNG Carpas y Lonas" width="340" height="340"></span>
+    </div>
+  </div>
+  <a class="scroll-pista hero-in" href="#cinta" aria-label="Bajar a la siguiente sección"><span></span></a>
+</section>
+
+<!-- ============ S2 CINTA ============ -->
+<section class="cinta" id="cinta" aria-label="Lo que rentamos y dónde">
+  <div class="cinta-in">
+    <div class="fila f1"><div class="tr" data-mq>
+      <span>CARPAS ◆ LONAS ◆ SILLAS ◆ MESAS ◆ BODAS ◆ FIESTAS ◆ EVENTOS EMPRESARIALES ◆ 24 HORAS ◆ CDMX ◆ ESTADO DE MÉXICO ◆&nbsp;</span>
+      <span aria-hidden="true">CARPAS ◆ LONAS ◆ SILLAS ◆ MESAS ◆ BODAS ◆ FIESTAS ◆ EVENTOS EMPRESARIALES ◆ 24 HORAS ◆ CDMX ◆ ESTADO DE MÉXICO ◆&nbsp;</span>
+    </div></div>
+    <div class="fila f2" aria-hidden="true"><div class="tr rev" data-mq>
+      <span>CARPAS ◆ LONAS ◆ SILLAS ◆ MESAS ◆ BODAS ◆ FIESTAS ◆ EVENTOS EMPRESARIALES ◆ 24 HORAS ◆ CDMX ◆ ESTADO DE MÉXICO ◆&nbsp;</span>
+      <span>CARPAS ◆ LONAS ◆ SILLAS ◆ MESAS ◆ BODAS ◆ FIESTAS ◆ EVENTOS EMPRESARIALES ◆ 24 HORAS ◆ CDMX ◆ ESTADO DE MÉXICO ◆&nbsp;</span>
+    </div></div>
+  </div>
+</section>
+
+<!-- ============ S3 MANIFIESTO ============ -->
+<section class="manif sec" aria-labelledby="h-manif">
+  <div class="wrap">
+    <p class="eyebrow rv">Nuestra forma de trabajar</p>
+    <h2 class="manif-t" id="h-manif" data-palabras>Un gran evento no se improvisa. Empieza con un techo firme, una mesa bien puesta y alguien que contesta cuando lo necesitas: de día, de noche o de madrugada.</h2>
+    <ul class="conts">
+      <li class="cont rv" data-n="24">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="c-bg"/><circle cx="50" cy="50" r="44" class="c-fg" pathLength="1" transform="rotate(-90 50 50)"/></svg>
+        <div><b class="num"><span class="cn">24</span><small>h</small></b><span>de atención</span></div>
+      </li>
+      <li class="cont rv" data-n="2">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="c-bg"/><circle cx="50" cy="50" r="44" class="c-fg" pathLength="1" transform="rotate(-90 50 50)"/></svg>
+        <div><b class="num"><span class="cn">2</span></b><span>zonas: CDMX y Estado de México</span></div>
+      </li>
+      <li class="cont rv" data-n="4">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" class="c-bg"/><circle cx="50" cy="50" r="44" class="c-fg" pathLength="1" transform="rotate(-90 50 50)"/></svg>
+        <div><b class="num"><span class="cn">4</span></b><span>rentas: carpas, lonas, sillas y mesas</span></div>
+      </li>
+    </ul>
+    <a class="lnk rv" href="#contacto" data-wa="Hola, quiero contarles la fecha de mi evento para que me cotizen.">Cuéntanos tu fecha <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ============ S4 QUÉ RENTAMOS ============ -->
+<section class="rent" id="rentamos" aria-labelledby="h-rent">
+  <div class="rent-pin" data-pin>
+    <div class="rent-stick">
+      <div class="wrap rent-cab">
+        <p class="eyebrow rv">Qué rentamos</p>
+        <h2 class="h2 rv-m" id="h-rent"><span class="ln"><span>Techo, lona, silla y mesa.</span></span><span class="ln"><span><em class="oro">Un solo proveedor.</em></span></span></h2>
+      </div>
+      <div class="rent-vp">
+        <div class="rent-track" data-track tabindex="0" aria-label="Carrusel de lo que rentamos">
+          <article class="rcard">
+            <div class="rphoto"><img src="assets/img/010-foto.jpg" alt="Carpa tensada naranja montada sobre el pasto" loading="lazy" style="object-position:50% 40%"></div>
+            <span class="rnum" aria-hidden="true">01</span>
+            <div class="rtxt"><h3>Carpas</h3><p>El techo que cambia tu evento: espacios amplios y cubiertos para que el sol o la lluvia no decidan por ti.</p>
+            <a class="lnk" href="#contacto" data-wa="Hola, quiero cotizar la renta de carpas para mi evento.">Quiero mi carpa <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="rcard">
+            <div class="rphoto"><img src="assets/img/002-foto.jpg" alt="Interior de carpa blanca con vuelos rosas y ventanas arqueadas, de noche" loading="lazy" style="object-position:50% 60%"></div>
+            <span class="rnum" aria-hidden="true">02</span>
+            <div class="rtxt"><h3>Lonas</h3><p>Cobertura versátil para patios, calles y jardines, con acabados que se ven bien en las fotos.</p>
+            <a class="lnk" href="#contacto" data-wa="Hola, quiero cotizar la renta de lonas para mi evento.">Cotizar lonas <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="rcard">
+            <div class="rphoto"><img class="zoom" src="assets/img/021-foto.jpg" alt="Sillas negras acomodadas junto a las mesas dentro de una carpa" loading="lazy" style="object-position:15% 90%"></div>
+            <span class="rnum" aria-hidden="true">03</span>
+            <div class="rtxt"><h3>Sillas</h3><p>Lugar para cada invitado, acomodadas como imaginas la noche.</p>
+            <a class="lnk" href="#contacto" data-wa="Hola, quiero cotizar la renta de sillas para mi evento.">Cotizar sillas <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="rcard">
+            <div class="rphoto"><img class="zoom" src="assets/img/021-foto.jpg" alt="Mesa con mantel blanco y camino morado lista para un evento" loading="lazy" style="object-position:80% 85%"></div>
+            <span class="rnum" aria-hidden="true">04</span>
+            <div class="rtxt"><h3>Mesas</h3><p>Mesas listas para vestirse de gala, con tu estilo y tu paleta.</p>
+            <a class="lnk" href="#contacto" data-wa="Hola, quiero cotizar la renta de mesas para mi evento.">Cotizar mesas <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+        <div class="dots" data-dots aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S5 EVENTOS ============ -->
+<section class="evs sec" id="eventos" aria-labelledby="h-ev">
+  <div class="wrap">
+    <p class="eyebrow rv">Para cada ocasión</p>
+    <h2 class="h2 rv-m" id="h-ev"><span class="ln"><span>Cada evento tiene</span></span><span class="ln"><span><em class="oro">su propio escenario</em></span></span></h2>
+    <div class="ev-pila">
+      <article class="ev" style="--n:0;--tinte:rgba(214,36,110,.22)">
+        <div class="ev-img"><img src="assets/img/021-foto.jpg" alt="Mesas con camino morado, mantel blanco y sillas negras dentro de una carpa para boda" loading="lazy" style="object-position:50% 55%"></div>
+        <div class="ev-txt"><span class="ev-n">01</span><h3>Bodas</h3>
+          <p>Tu día, sin imprevistos de clima ni de espacio. Carpas elegantes, mesas y sillas dispuestas para que lo único que se te olvide sea el reloj.</p>
+          <ul class="tags"><li>Carpas</li><li>Mesas</li><li>Sillas</li></ul>
+          <a class="btn btn-s" href="#contacto" data-wa="Hola, quiero cotizar carpas, mesas y sillas para mi boda.">Quiero mi boda así</a></div>
+      </article>
+      <article class="ev" style="--n:1;--tinte:rgba(224,123,47,.2)">
+        <div class="ev-img"><img src="assets/img/004-foto.jpg" alt="Carpa con vuelos rosas lista para una fiesta" loading="lazy" style="object-position:50% 40%"></div>
+        <div class="ev-txt"><span class="ev-n">02</span><h3>Fiestas</h3>
+          <p>Cumpleaños, bautizos, graduaciones o reuniones en familia: convierte tu patio o tu calle en el mejor salón de la zona.</p>
+          <ul class="tags"><li>Lonas</li><li>Carpas</li><li>Sillas</li></ul>
+          <a class="btn btn-s" href="#contacto" data-wa="Hola, estoy listo para mi fiesta y quiero cotizar la renta de carpas, lonas, sillas y mesas.">Estoy listo para mi fiesta</a></div>
+      </article>
+      <article class="ev" style="--n:2;--tinte:rgba(111,169,91,.2)">
+        <div class="ev-img"><img src="assets/img/008-foto.jpg" alt="Carpa grande con vuelos verdes para un evento empresarial" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="ev-txt"><span class="ev-n">03</span><h3>Eventos empresariales</h3>
+          <p>Reuniones, lanzamientos, ferias y posadas: espacios cubiertos que se ven profesionales y se montan sin frenar tu operación.</p>
+          <ul class="tags"><li>Carpas</li><li>Mesas</li><li>Sillas</li></ul>
+          <a class="btn btn-s" href="#contacto" data-wa="Hola, quiero cotizar la renta de carpas y mobiliario para un evento empresarial.">Cotizar mi evento empresarial</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 PROCESO ============ -->
+<section class="proc" id="proceso" aria-labelledby="h-proc">
+  <div class="wrap proc-cab">
+    <p class="eyebrow rv">Así trabajamos</p>
+    <h2 class="h2 rv-m" id="h-proc"><span class="ln"><span>Mira cómo</span></span><span class="ln"><span><em class="oro">se levanta</em></span></span></h2>
+  </div>
+  <div class="wrap proc-grid" data-proc>
+    <div class="proc-svgcol">
+      <svg class="tent" viewBox="0 0 600 420" role="img" aria-label="Ilustración de una carpa que se arma paso a paso: suelo, postes, techo y vuelos">
+        <g fill="none" stroke="#C9A55E" stroke-linecap="round" stroke-linejoin="round">
+          <ellipse class="dr" data-a="0" data-b=".12" cx="300" cy="352" rx="250" ry="46" pathLength="1" stroke-width="1.5"/>
+          <path class="dr" data-a=".08" data-b=".25" d="M300 306 L300 398 M180 316 L120 384 M420 316 L480 384 M90 352 L510 352" pathLength="1" stroke-width="1" stroke-opacity=".6"/>
+          <line class="dr" data-a=".25" data-b=".37" x1="130" y1="350" x2="130" y2="205" pathLength="1" stroke-width="3"/>
+          <line class="dr" data-a=".28" data-b=".4" x1="470" y1="350" x2="470" y2="205" pathLength="1" stroke-width="3"/>
+          <line class="dr" data-a=".31" data-b=".43" x1="190" y1="322" x2="190" y2="195" pathLength="1" stroke-width="2" stroke-opacity=".7"/>
+          <line class="dr" data-a=".34" data-b=".46" x1="410" y1="322" x2="410" y2="195" pathLength="1" stroke-width="2" stroke-opacity=".7"/>
+          <line class="dr" data-a=".37" data-b=".5" x1="300" y1="350" x2="300" y2="100" pathLength="1" stroke-width="3"/>
+          <line class="dr" data-a=".4" data-b=".5" x1="300" y1="322" x2="300" y2="112" pathLength="1" stroke-width="1.5" stroke-opacity=".5" transform="translate(0 0)"/>
+          <polygon class="fade rfill" data-a=".55" data-b=".8" points="130,205 300,100 470,205" fill="#C9A55E" stroke="none"/>
+          <path class="dr" data-a=".5" data-b=".72" d="M130 205 L300 100 L470 205 Z" pathLength="1" stroke-width="2.5"/>
+          <path class="dr" data-a=".6" data-b=".8" d="M300 100 L190 195 M300 100 L410 195 M190 195 L130 205 M410 195 L470 205" pathLength="1" stroke-width="1.3" stroke-opacity=".7"/>
+          <path class="fade vfill" data-a=".8" data-b=".92" d="M130 205 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 L130 205 Z" fill="#C9A55E" fill-opacity=".28" stroke="none"/>
+          <path class="dr" data-a=".8" data-b="1" d="M130 205 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0 q21.25 28 42.5 0" pathLength="1" stroke="#F0D58C" stroke-width="2.4"/>
+        </g>
+        <g class="luces" fill="#FFD98A">
+          <circle class="luz" cx="151" cy="219" r="5"/><circle class="luz" cx="194" cy="219" r="5"/><circle class="luz" cx="236" cy="219" r="5"/><circle class="luz" cx="279" cy="219" r="5"/><circle class="luz" cx="321" cy="219" r="5"/><circle class="luz" cx="364" cy="219" r="5"/><circle class="luz" cx="406" cy="219" r="5"/><circle class="luz" cx="449" cy="219" r="5"/>
+        </g>
+        <g class="fade mesas" data-a=".86" data-b=".98" fill="none" stroke="#F0D58C" stroke-width="1.4">
+          <ellipse cx="240" cy="332" rx="30" ry="9"/><ellipse cx="360" cy="332" rx="30" ry="9"/><ellipse cx="300" cy="300" rx="26" ry="7"/>
+          <circle cx="206" cy="336" r="3"/><circle cx="274" cy="336" r="3"/><circle cx="326" cy="336" r="3"/><circle cx="394" cy="336" r="3"/><circle cx="270" cy="302" r="3"/><circle cx="330" cy="302" r="3"/>
+        </g>
+      </svg>
+      <p class="proc-prog" aria-hidden="true"><span id="procBar"></span></p>
+    </div>
+    <ol class="pasos">
+      <li class="paso on" data-i="0"><span class="pn">01</span><div><h3>Cuéntanos tu evento</h3><p>Fecha, lugar y qué necesitas. Un mensaje por WhatsApp basta.</p></div></li>
+      <li class="paso" data-i="1"><span class="pn">02</span><div><h3>Recibe tu cotización</h3><p>Clara y a tu medida, sin letras chiquitas.</p></div></li>
+      <li class="paso" data-i="2"><span class="pn">03</span><div><h3>Montamos en tu lugar</h3><p>Llevamos, armamos y dejamos todo listo.</p><img class="mini" src="assets/img/013-foto.jpg" alt="Técnico de CNG armando una carpa naranja" loading="lazy" width="320" height="213"></div></li>
+      <li class="paso" data-i="3"><span class="pn">04</span><div><h3>Tú, a disfrutar</h3><p>Nosotros nos encargamos del resto.</p><img class="mini" src="assets/img/021-foto.jpg" alt="Mesas listas y carpa montada para disfrutar el evento" loading="lazy" width="320" height="213"></div></li>
+    </ol>
+  </div>
+  <div class="wrap proc-fin"><a class="btn btn-p mag" href="#contacto" data-wa="Hola, estoy listo y quiero mi cotización para mi evento.">Estoy listo, quiero mi cotización</a></div>
+</section>
+
+<!-- ============ S7 GALERÍA ============ -->
+<section class="gal" id="galeria" aria-labelledby="h-gal">
+  <div class="abre" data-abre>
+    <div class="abre-st">
+      <div class="abre-marco"><img src="assets/img/021-foto.jpg" alt="Mesas puestas con camino morado y sillas negras bajo una carpa montada por CNG" loading="lazy" style="object-position:50% 60%"><div class="abre-velo"></div></div>
+      <div class="abre-frases" aria-hidden="false"><p class="fr">Mesas puestas.</p><p class="fr">Techo firme.</p><p class="fr">Evento listo.</p></div>
+    </div>
+  </div>
+  <div class="wrap sec">
+    <p class="eyebrow rv">Montajes reales de CNG</p>
+    <h2 class="h2 rv-m" id="h-gal"><span class="ln"><span>Montajes reales,</span></span><span class="ln"><span><em class="oro">a la medida de tu fiesta</em></span></span></h2>
+    <div class="mosaico">
+      <div class="mcol" data-par=".07">
+        <button class="tile rv" data-i="0"><img src="assets/img/011-foto.jpg" alt="Interior de carpa con vuelos verdes en formato vertical" loading="lazy" class="v"></button>
+        <button class="tile rv" data-i="1"><img src="assets/img/013-foto.jpg" alt="Técnico de CNG armando una carpa naranja" loading="lazy"></button>
+        <button class="tile rv" data-i="2"><img src="assets/img/003-foto.jpg" alt="Montaje de carpa de Lonas y carpas CNG" loading="lazy"></button>
+        <button class="tile rv" data-i="3"><img src="assets/img/016-foto.jpg" alt="Montaje de carpa para evento de Lonas y carpas CNG" loading="lazy"></button>
+      </div>
+      <div class="mcol" data-par="-.05">
+        <button class="tile rv" data-i="4"><img src="assets/img/008-foto.jpg" alt="Carpa grande con vuelos verdes" loading="lazy"></button>
+        <button class="tile rv" data-i="5"><img src="assets/img/018-foto.jpg" alt="Montaje vertical de carpa de CNG" loading="lazy" class="v"></button>
+        <button class="tile rv" data-i="6"><img src="assets/img/005-foto.jpg" alt="Carpa y mobiliario montados por Lonas y carpas CNG" loading="lazy"></button>
+        <button class="tile rv" data-i="7"><img src="assets/img/015-foto.jpg" alt="Detalle de cuerdas y postes de una carpa naranja" loading="lazy"></button>
+      </div>
+      <div class="mcol" data-par=".04">
+        <button class="tile rv" data-i="8"><img src="assets/img/010-foto.jpg" alt="Carpa tensada naranja sobre el pasto" loading="lazy"></button>
+        <button class="tile rv" data-i="9"><img src="assets/img/004-foto.jpg" alt="Carpa con vuelos rosas" loading="lazy"></button>
+        <button class="tile rv" data-i="10"><img src="assets/img/014-foto.jpg" alt="Montaje de carpa para evento de CNG" loading="lazy"></button>
+        <button class="tile rv" data-i="11"><img src="assets/img/017-foto.jpg" alt="Carpa montada para fiesta por Lonas y carpas CNG" loading="lazy"></button>
+      </div>
+    </div>
+    <p class="cta-c rv"><a class="btn btn-p mag" href="#contacto" data-wa="Hola, quiero un montaje como los de sus fotos. ¿Me cotizan?">Quiero un montaje así</a></p>
+  </div>
+</section>
+
+<!-- ============ S8 COLORES ============ -->
+<section class="color sec" id="colores" aria-labelledby="h-col">
+  <div class="wrap color-grid">
+    <div class="color-izq">
+      <p class="eyebrow rv">Personaliza</p>
+      <h2 class="h2 rv-m" id="h-col"><span class="ln"><span>Dale <em class="oro">color</em></span></span><span class="ln"><span>a tu carpa</span></span></h2>
+      <p class="rv">Hemos montado carpas con vuelos en rosa, verde, naranja y morado. Elige un tono, mira un montaje real y confirma por WhatsApp la disponibilidad para tu fecha.</p>
+      <div class="swatches" role="radiogroup" aria-label="Color de los vuelos">
+        <button class="sw on" role="radio" aria-checked="true" data-c="#D6246E" data-n="rosa" data-i="0" aria-label="Rosa"><span style="background:#D6246E"></span></button>
+        <button class="sw" role="radio" aria-checked="false" data-c="#6FA95B" data-n="verde" data-i="1" aria-label="Verde"><span style="background:#6FA95B"></span></button>
+        <button class="sw" role="radio" aria-checked="false" data-c="#E07B2F" data-n="naranja" data-i="2" aria-label="Naranja"><span style="background:#E07B2F"></span></button>
+        <button class="sw" role="radio" aria-checked="false" data-c="#6B2A5E" data-n="morado" data-i="3" aria-label="Morado"><span style="background:#6B2A5E"></span></button>
+      </div>
+      <svg class="tent-c" viewBox="0 0 400 300" role="img" aria-label="Carpa con vuelos que cambian de color">
+        <rect x="64" y="132" width="272" height="118" fill="#fff" fill-opacity=".7" stroke="#7A5718" stroke-width="1.5"/>
+        <path d="M100 250 V190 a24 24 0 0 1 48 0 V250 M176 250 V190 a24 24 0 0 1 48 0 V250 M252 250 V190 a24 24 0 0 1 48 0 V250" fill="none" stroke="#7A5718" stroke-width="1.3" stroke-opacity=".6"/>
+        <polygon points="40,132 200,38 360,132" fill="#fff" stroke="#7A5718" stroke-width="2" stroke-linejoin="round"/>
+        <path class="vuelo" d="M40 132 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 q20 26 40 0 L40 132 Z" stroke="#7A5718" stroke-width="1"/>
+        <line x1="64" y1="250" x2="336" y2="250" stroke="#7A5718" stroke-width="2"/>
+        <line x1="40" y1="132" x2="40" y2="252" stroke="#7A5718" stroke-width="3"/><line x1="360" y1="132" x2="360" y2="252" stroke="#7A5718" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="color-der">
+      <div class="color-marco">
+        <img class="cf on" src="assets/img/002-foto.jpg" alt="Montaje real con vuelos en tono rosa" loading="lazy">
+        <img class="cf" src="assets/img/008-foto.jpg" alt="Montaje real con vuelos en tono verde" loading="lazy">
+        <img class="cf" src="assets/img/010-foto.jpg" alt="Montaje real en tono naranja" loading="lazy">
+        <img class="cf" src="assets/img/021-foto.jpg" alt="Montaje real con detalles en tono morado" loading="lazy">
+      </div>
+      <p class="color-pie" aria-live="polite">Montaje real en tono <b id="colorN">rosa</b></p>
+      <a class="btn btn-p" id="colorCta" href="#contacto" data-wa="Hola, quiero una carpa con vuelos en color rosa. ¿Tienen disponibilidad para mi fecha?">Quiero este color</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S9 POR QUÉ CNG ============ -->
+<section class="why sec" aria-labelledby="h-why">
+  <div class="wrap">
+    <p class="eyebrow rv">Por qué CNG</p>
+    <h2 class="h2 rv-m" id="h-why"><span class="ln"><span>Un evento tranquilo</span></span><span class="ln"><span><em class="oro">empieza con el proveedor correcto</em></span></span></h2>
+    <div class="bento">
+      <article class="bx b1 rv rot">
+        <svg class="reloj" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(201,165,94,.4)"/><g id="ticks" stroke="#C9A55E"></g><g class="aguja"><line x1="60" y1="60" x2="60" y2="16" stroke="#FFD98A" stroke-width="2.5" stroke-linecap="round"/></g><circle cx="60" cy="60" r="4" fill="#FFD98A"/></svg>
+        <h3>24 horas</h3><p>Escríbenos cuando te nazca la duda. Aquí siempre hay alguien.</p>
+      </article>
+      <article class="bx b2 rv rot">
+        <svg class="const" viewBox="0 0 160 70" aria-hidden="true"><g stroke="rgba(201,165,94,.35)"><line x1="20" y1="48" x2="52" y2="22"/><line x1="52" y1="22" x2="88" y2="40"/><line x1="88" y1="40" x2="120" y2="16"/><line x1="88" y1="40" x2="140" y2="54"/></g><g fill="#FFD98A"><circle cx="20" cy="48" r="3"/><circle cx="52" cy="22" r="3"/><circle cx="88" cy="40" r="3"/><circle cx="120" cy="16" r="3"/><circle cx="140" cy="54" r="3"/></g></svg>
+        <h3>CDMX + Edomex</h3><p>Llegamos a donde está tu fiesta.</p>
+      </article>
+      <article class="bx b3 rv rot"><h3>Todo en un solo lugar</h3><p>Carpas, lonas, sillas y mesas con un solo contacto.</p></article>
+      <article class="bx b4 rv rot"><h3>Eventos de todo tipo</h3><p>Bodas, fiestas y empresariales.</p></article>
+      <article class="bx b5 rv rot"><h3>Trato directo</h3><p>Hablas por WhatsApp con quien monta tu evento.</p></article>
+      <article class="bx b6 rv rot"><h3>Montaje que se ve bien</h3><p>Vuelos de colores y acabados limpios, como los de nuestras fotos.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 COBERTURA ============ -->
+<section class="cob" aria-labelledby="h-cob">
+  <svg class="cob-svg" id="cobSvg" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="cob-big" aria-hidden="true"><span data-cob>CDMX ◆ ESTADO DE MÉXICO ◆ CDMX ◆ ESTADO DE MÉXICO ◆</span></div>
+  <div class="wrap cob-in">
+    <h2 class="h2 rv-m" id="h-cob"><span class="ln"><span>Cobertura en</span></span><span class="ln"><span><em class="oro">CDMX y Estado de México</em></span></span></h2>
+    <p class="cob-p rv">Tu fiesta puede estar en cualquier colonia. Pregúntanos por tu zona.</p>
+    <a class="btn btn-p mag rv" href="#contacto" data-wa="Hola, ¿llegan a mi zona? Quiero saber si pueden montar mi evento.">Pregúntanos por mi zona</a>
+  </div>
+</section>
+
+<!-- ============ S11 PREGUNTAS ============ -->
+<section class="faq sec" id="preguntas" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div>
+      <p class="eyebrow rv">Preguntas</p>
+      <h2 class="h2 rv-m" id="h-faq"><span class="ln"><span>Lo que casi</span></span><span class="ln"><span><em class="oro">todos preguntan</em></span></span></h2>
+      <a class="lnk rv" href="#contacto" data-wa="Hola, tengo una duda sobre la renta de carpas, lonas, sillas o mesas.">Tengo otra duda, escríbanme <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="acc" data-acc>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a1" id="q1">¿Qué rentan?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a1" role="region" aria-labelledby="q1"><div><p>Rentamos carpas, lonas, sillas y mesas para eventos.</p></div></div></div>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a2" id="q2">¿En qué zonas dan servicio?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a2" role="region" aria-labelledby="q2"><div><p>Damos servicio en la Ciudad de México y en el Estado de México.</p></div></div></div>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a3" id="q3">¿Atienden a cualquier hora?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a3" role="region" aria-labelledby="q3"><div><p>Sí, atendemos las 24 horas.</p></div></div></div>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a4" id="q4">¿Para qué eventos rentan?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a4" role="region" aria-labelledby="q4"><div><p>Para fiestas, bodas y eventos empresariales.</p></div></div></div>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a5" id="q5">¿Cómo pido mi cotización?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a5" role="region" aria-labelledby="q5"><div><p>Por el formulario de esta página o directo por WhatsApp: cuéntanos la fecha, el lugar y qué necesitas.</p></div></div></div>
+      <div class="ac rv"><h3><button aria-expanded="false" aria-controls="a6" id="q6">¿Puedo elegir el color de la carpa?<i aria-hidden="true"></i></button></h3><div class="ac-p" id="a6" role="region" aria-labelledby="q6"><div><p>Hemos montado vuelos en rosa, verde, naranja y morado; escríbenos y confirmamos opciones para tu fecha.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 CONTACTO ============ -->
+<section class="cont-sec sec" id="contacto" aria-labelledby="h-con">
+  <div class="con-bg" aria-hidden="true"><img src="assets/img/021-foto.jpg" alt="" loading="lazy"></div>
+  <svg class="con-anillo" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="none" stroke="rgba(201,165,94,.35)" stroke-dasharray="3 12"/><circle cx="200" cy="200" r="150" fill="none" stroke="rgba(201,165,94,.25)"/></svg>
+  <div class="wrap con-grid">
+    <div class="con-txt">
+      <p class="eyebrow rv">Cotiza sin compromiso</p>
+      <h2 class="h2 rv-m" id="h-con"><span class="ln"><span>Platiquemos de</span></span><span class="ln"><span><em class="oro">tu evento</em></span></span></h2>
+      <p class="rv">Cuéntanos fecha, lugar y qué necesitas. Te respondemos por WhatsApp.</p>
+      <p class="rv con-24"><span class="punto"></span> Atendemos las 24 horas</p>
+      <a class="btn btn-s rv" href="https://wa.me/" data-wa="Hola, quiero apartar mi fecha. ¿Tienen disponibilidad?">Apartar mi fecha ahora</a>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="form-in">
+        <label class="fld"><span>Tu nombre *</span><input type="text" name="nombre" id="f-nombre" autocomplete="name" required placeholder="¿Cómo te llamas?"></label>
+        <label class="fld"><span>Tipo de evento</span><select name="tipo" id="f-tipo"><option>Boda</option><option>Fiesta</option><option>Evento empresarial</option><option>Otro</option></select></label>
+        <div class="dos">
+          <label class="fld"><span>Fecha tentativa</span><input type="date" name="fecha" id="f-fecha"></label>
+          <label class="fld"><span>Zona</span><select name="zona" id="f-zona"><option>CDMX</option><option>Estado de México</option><option>Aún no lo sé</option></select></label>
+        </div>
+        <fieldset class="fld need"><legend>Qué necesitas</legend>
+          <label class="chk"><input type="checkbox" name="need" value="Carpa" checked><span>Carpa</span></label>
+          <label class="chk"><input type="checkbox" name="need" value="Lonas"><span>Lonas</span></label>
+          <label class="chk"><input type="checkbox" name="need" value="Sillas"><span>Sillas</span></label>
+          <label class="chk"><input type="checkbox" name="need" value="Mesas"><span>Mesas</span></label>
+        </fieldset>
+        <label class="fld"><span>Mensaje</span><textarea name="msg" id="f-msg" rows="3" placeholder="Cuéntanos lo que tengas en mente"></textarea></label>
+        <p class="err" id="f-err" role="alert" hidden>Dinos tu nombre para poder atenderte.</p>
+        <button class="btn btn-p btn-block" type="submit" id="f-send">Enviar mi solicitud por WhatsApp</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="foot-gran" aria-hidden="true"><span class="hueco">CNG</span><span class="lleno">CNG</span></div>
+  <div class="wrap foot-in">
+    <div class="foot-marca">
+      <span class="insig"><img src="assets/logo.png" alt="Logo de Lonas y carpas CNG" width="340" height="340" loading="lazy"></span>
+      <p><b>Lonas y carpas CNG</b><br>Renta de carpas, lonas, sillas y mesas en CDMX y Estado de México · 24 horas</p>
+    </div>
+    <nav class="foot-nav" aria-label="Pie de página"><a href="#rentamos">Qué rentamos</a><a href="#eventos">Eventos</a><a href="#proceso">Proceso</a><a href="#galeria">Galería</a><a href="#colores">Colores</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <ul class="redes" aria-label="Redes sociales">
+      <li><a href="https://www.tiktok.com/@lonasycarpascng22" target="_blank" rel="noopener">TikTok @lonasycarpascng22</a></li>
+      <li><span>Facebook: lonas y carpas cng</span></li>
+      <li><span>Instagram: lonas y carpas cng</span></li>
+    </ul>
+    <div class="foot-baja"><p>© 2026 Lonas y carpas CNG. Todos los derechos reservados.</p><a href="#inicio">Volver arriba ↑</a></div>
+  </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa-float" id="waFloat" href="https://wa.me/" data-wa="Hola, quiero cotizar mi evento." aria-label="Escribir por WhatsApp" target="_blank" rel="noopener">
+  <span class="wa-aro" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#0A0908" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#E9CD8A" d="M8.6 7.4c.3-.5.8-.4 1.1 0l.9 1.6c.2.4 0 .8-.3 1.1l-.5.5c.8 1.5 1.9 2.600 3.500 3.400l.6-.6c.3-.3.7-.4 1.100-.2l1.600.9c.4.3.5.8.1 1.300-.7 1-1.800 1.300-3 .9-3-1-5.200-3.200-6.200-6.200-.2-.7 0-1.500.3-2.200z"/></svg>
+  <span class="wa-tip" id="waTip">¿Cotizamos tu evento?</span>
+</a>
+
+<!-- Visor de galería -->
+<dialog id="visor" aria-label="Visor de fotos">
+  <button class="v-x" id="vX" aria-label="Cerrar">✕</button>
+  <button class="v-n v-prev" id="vPrev" aria-label="Foto anterior">‹</button>
+  <figure><img id="vImg" src="" alt=""><figcaption id="vCap"></figcaption></figure>
+  <button class="v-n v-next" id="vNext" aria-label="Foto siguiente">›</button>
+</dialog>
+
+</body>
+</html>
